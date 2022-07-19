@@ -1,6 +1,6 @@
 ```
-03884e9eb7349854c82bf79e839834ab *ARM64/install.tar.gz
-27268b1166d2e8439aa2b326a8834b6d *x64/install.tar.gz
-17a65975317d1c6dc690328b1f1941d0 *-DistroLauncher
-bc749b9be957e06d549afe30cd8fa74d *-DistroLauncher-Appx
+c30fa0f007fd26720207b9ad0ba59417 *ARM64/install.tar.gz
+7d7d09e5b0131484317f830a68308eca *x64/install.tar.gz
+a389862103a942c8ccf47522a2ae28f9 *-DistroLauncher
+cdc227f5f623148ccac9849669f7c290 *-DistroLauncher-Appx
 ```
