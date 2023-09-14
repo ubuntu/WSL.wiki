@@ -1,5 +1,3 @@
-# Ubuntu WSL autoinstall experimental feature explanation
-
 The Ubuntu Preview app exposes a rather incomplete and highly experimental subset of the automatic installation feature offered by subiquity. In the following sections we’ll explore what can be done with that feature and how to do it.
 
 From now on we assume the reader had just installed the Ubuntu Preview app from Microsoft Store and didn’t register an instance of Ubuntu Preview just yet.
