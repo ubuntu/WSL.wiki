@@ -39,9 +39,11 @@ identity:
 </tr>
 <tr>
 <td>
-Note the indentation: the data is nested under the “autoinstall” YAML key.
+
+Note the indentation: the data is nested under the `autoinstall` YAML key.
 </td>
 <td>
+
 Note the indentation: the autoinstall config data is not nested under any YAML key.
 Also, there is no `#cloud-config` heading comment.
 </td>
