@@ -229,6 +229,8 @@ Configuration data that will be written to `/etc/wsl.conf` as part of the setup 
 - network_generateresolvconf: boolean
 
 #### wslconfadvanced
+- type: mapping, see below
+- default: no default
 Configuration that will be written to `/etc/wsl.conf` as part of the setup process.
 - interop_enabled: boolean
 - interop_appendwindowspath: boolean
