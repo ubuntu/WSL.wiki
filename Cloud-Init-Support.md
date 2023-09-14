@@ -81,7 +81,7 @@ After some seconds we should have an instance of Mantic Minotaur ready. Notice t
 
 Running a command with sudo demonstrates that the password was set to “ubuntu” as we would expect.
 
-<!--TODO: Copy-paste image -->
+![image](https://github.com/ubuntu/WSL/assets/47142856/9bd0e1d9-7f2e-466c-b9f8-12ed681f0d61)
 
 Experiment playing with that config by changing the username and password. Don’t forget that this is a setup process, so you’ll need to unregister the existing Ubuntu Preview instance before running the auto install command again. To generate the encrypted version of the desired password you can run on another instance of Ubuntu the mkpasswd command (part of the whois package) or openssl passwd:
 
