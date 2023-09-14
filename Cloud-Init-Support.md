@@ -122,7 +122,7 @@ wslconfadvanced:
 
 The result should look something like:
 
-<!--TODO: Copy-paste image -->
+![image](https://github.com/ubuntu/WSL/assets/47142856/4397349e-3b36-4434-af9b-a49b93f7545c)
 
 That’s it. Although rather limited, the Ubuntu WSL auto install feature has potential to unlock many interesting use cases, such as allowing standardized deployments of WSL instances or installing packages via early and late commands.
 
